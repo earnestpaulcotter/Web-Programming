@@ -1,0 +1,25 @@
+body {
+    width: 590px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.grayBox {
+    border: 1px outset rgb(213, 213, 213);
+    background-color: rgb(213, 213, 213);
+}
+
+.textinbox1 {
+    margin-left: 15px;
+    line-height: 30px;
+}
+
+.name1 {
+    word-spacing: 10px;
+}
+
+.textinbox2 {
+    margin-left: 15px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
