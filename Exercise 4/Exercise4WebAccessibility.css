@@ -1,0 +1,46 @@
+body {
+    background-color: rgb(255, 77, 169);
+    width: 590px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+p {
+    font-family: Arial;
+    font-weight: bold;
+}
+
+li {
+    font-family: Arial;
+    font-weight: bold;
+}
+
+.dvdr {
+    width: 430px;
+    text-align: center;
+}
+
+.cart {
+    width: 30px;
+    height: 30px;
+    margin-left: 400px;
+    margin-bottom: -3px;
+}
+
+.main {
+    margin-left: 75px;
+    margin-right: 85px;
+}
+
+.img {
+    width: 430px;
+    height: 430px;
+    margin-bottom: -17px;
+}
+
+.txt {
+    background-color: rgb(253, 239, 217);
+    color: rgb(18, 220, 255);
+    font-size: 20px;
+    margin-bottom: -12px;
+}
